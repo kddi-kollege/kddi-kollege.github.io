@@ -1,3 +1,249 @@
 {
-  "photos": []
+  "photos": [
+    {
+      "src": "photos/42551.webp",
+      "caption": {
+        "ru": "Общий вид зала пленарного заседания",
+        "en": "A wide view of the plenary audience"
+      }
+    },
+    {
+      "src": "photos/42510.webp",
+      "caption": {
+        "ru": "Участники конференции в зале",
+        "en": "Conference audience"
+      }
+    },
+    {
+      "src": "photos/42528.webp",
+      "caption": {
+        "ru": "Выступление участника пленарного заседания",
+        "en": "A plenary session speaker"
+      }
+    },
+    {
+      "src": "photos/42552.webp",
+      "caption": {
+        "ru": "Дискуссия на пленарном заседании",
+        "en": "Discussion during the plenary session"
+      }
+    },
+    {
+      "src": "photos/42512.webp",
+      "caption": {
+        "ru": "Участница конференции выступает перед аудиторией",
+        "en": "A conference participant addresses the audience"
+      }
+    },
+    {
+      "src": "photos/42521.webp",
+      "caption": {
+        "ru": "Зрители и участники конференции",
+        "en": "Conference attendees"
+      }
+    },
+    {
+      "src": "photos/42534.webp",
+      "caption": {
+        "ru": "Выступление участницы пленарного заседания",
+        "en": "A speaker at the plenary session"
+      }
+    },
+    {
+      "src": "photos/42554.webp",
+      "caption": {
+        "ru": "Пленарное заседание: общий план",
+        "en": "Plenary session: stage view"
+      }
+    },
+    {
+      "src": "photos/42515.webp",
+      "caption": {
+        "ru": "Выступление международного участника",
+        "en": "An international guest speaks"
+      }
+    },
+    {
+      "src": "photos/42549.webp",
+      "caption": {
+        "ru": "Участники пленарного заседания",
+        "en": "Plenary participants"
+      }
+    },
+    {
+      "src": "photos/42548.webp",
+      "caption": {
+        "ru": "Аудитория конференции",
+        "en": "The conference audience"
+      }
+    },
+    {
+      "src": "photos/42545.webp",
+      "caption": {
+        "ru": "Обсуждение с международными гостями",
+        "en": "Discussion with international guests"
+      }
+    },
+    {
+      "src": "photos/42530.webp",
+      "caption": {
+        "ru": "Зарубежный гость на пленарном заседании",
+        "en": "An international guest at the plenary session"
+      }
+    },
+    {
+      "src": "photos/42536.webp",
+      "caption": {
+        "ru": "Обсуждение художественного наследия",
+        "en": "Discussion of artistic heritage"
+      }
+    },
+    {
+      "src": "photos/42511.webp",
+      "caption": {
+        "ru": "Участники конференции в зале",
+        "en": "Conference participants in the hall"
+      }
+    },
+    {
+      "src": "photos/42546.webp",
+      "caption": {
+        "ru": "Выступления участников пленарного заседания",
+        "en": "Plenary session participants"
+      }
+    },
+    {
+      "src": "photos/42517.webp",
+      "caption": {
+        "ru": "Гости и участники в аудитории",
+        "en": "Guests and delegates in the audience"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_01.webp",
+      "caption": {
+        "ru": "Демонстрация техники художественной вышивки",
+        "en": "Demonstration of decorative embroidery"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_02.webp",
+      "caption": {
+        "ru": "Произведения декоративно-прикладного искусства на выставке",
+        "en": "Decorative and applied art objects on display"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_03.webp",
+      "caption": {
+        "ru": "Участники пленарного заседания конференции",
+        "en": "Conference plenary session participants"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_05.webp",
+      "caption": {
+        "ru": "Участники дискуссии на пленарном заседании",
+        "en": "Plenary session discussion participants"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_06.webp",
+      "caption": {
+        "ru": "Выступление международного гостя на конференции",
+        "en": "An international guest speaking at the conference"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_07.webp",
+      "caption": {
+        "ru": "Участники пленарного заседания",
+        "en": "Participants at the plenary session"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_08.webp",
+      "caption": {
+        "ru": "Обсуждение художественного наследия на конференции",
+        "en": "Discussion of artistic heritage at the conference"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_09.webp",
+      "caption": {
+        "ru": "Общение зарубежных гостей и организаторов",
+        "en": "International guests and organisers in conversation"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_10.webp",
+      "caption": {
+        "ru": "Неформальное общение участников конференции",
+        "en": "Informal conversations among conference participants"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_11.webp",
+      "caption": {
+        "ru": "Дискуссия тематической секции",
+        "en": "Discussion at a thematic session"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_12.webp",
+      "caption": {
+        "ru": "Работа тематической секции конференции",
+        "en": "Conference thematic session in progress"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_13.webp",
+      "caption": {
+        "ru": "Выступление на тематической секции",
+        "en": "Presentation during a thematic session"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_14.webp",
+      "caption": {
+        "ru": "Обсуждение с участием международных экспертов",
+        "en": "Discussion with international experts"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_15.webp",
+      "caption": {
+        "ru": "Дискуссия по искусству и традиционным ремёслам",
+        "en": "Discussion of art and traditional crafts"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_16.webp",
+      "caption": {
+        "ru": "Участники тематической секции",
+        "en": "Thematic session participants"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_17.webp",
+      "caption": {
+        "ru": "Работа секции, посвящённой художественному наследию",
+        "en": "Session on artistic heritage"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_18.webp",
+      "caption": {
+        "ru": "Дискуссия в конференц-зале",
+        "en": "Discussion in the conference hall"
+      }
+    },
+    {
+      "src": "photos/conference_20261203_batch02_19.webp",
+      "caption": {
+        "ru": "Участники обсуждения на конференции",
+        "en": "Conference discussion participants"
+      }
+    }
+  ]
 }
